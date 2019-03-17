@@ -34,7 +34,6 @@ A ticket is assigned by calling `/api/tickets` with the following payload:
 // POST /api/tickets
 // Content-Type: application/json
 
-```
 {
   "data": {
     "type": "ticket",
